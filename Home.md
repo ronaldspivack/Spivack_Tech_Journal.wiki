@@ -7,3 +7,6 @@ This is my tech journal for classes I'm taking at Champlain College. Here you wi
 ***
 
 # Topics
+* a
+* b
+* c
