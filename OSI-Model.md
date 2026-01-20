@@ -17,6 +17,7 @@
 * 3 Network
 > * IP address
 * 2 Data link
+> * Network Interface Connector (NIC)
 > * Defines how packets get onto the media
 > * When it's safe to send
 > * Recipient ready to receive
