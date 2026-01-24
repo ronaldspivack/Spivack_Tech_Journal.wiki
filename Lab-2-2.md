@@ -1,6 +1,9 @@
 # Lab 2-2
 Used Wireshark to view MAC addresses while pinging. No problems with this lab.
 
+Command iprouteshow in linux to find dns
+
+
 ### What is a MAC address and what are its components?
 A unique identifier permanently assigned to your network device's hardware, made up of 12 hex digits separated by colons (example: A1:B2:C3:D4:E5:F6). The first half identifies the manufacturer, and the second half is the specific device number.
 
