@@ -1,18 +1,18 @@
 # Network Addressing
 
-## Topologies
-Types of networks - Not strict definitions, just helps us describe networks and relevant tech
-* Wide Area Network
-* Local Area Network
-* Metropolitan Area Network
-* Personal Area Network
+## MAC address
+NIC has a unique MAC address assigned by the manufacturer on Layer 2 of the OSI Model. It provides where NIC is physically but nothing about the network location of the device
+6 bytes (48 bits) in length, 12 hex digits: 33:c4:d8:90:e2:fb
+First 6 digits indicate vendor
+Last 6 digits assigned by vendor
 
-Local Area Network is a computer network that interconnects within a limited area such as Ethernet (wired) and Wi-Fi (Wireless)
+Ipconfig /all > physical address = MAC
 
-The topology is the architecture used to interconnect the networking equipment
+## IP Addresses
+First part > Network ID
+	Can be different lengths > 8 - 30 bits
+Second part > Host ID
+	Whatever is left out
 
-* Bus - simple, less cable, break in cable breaks whole network
-* Ring - every system gets their turn, no collisions, many systems are often idle so can be inefficient
-* Mesh - redundant, fault tolerant (network stays up if cable breaks), complicated and lots of cabling = expensive, doesn’t scale well good for small vital piece of network
-* Star - cable breaks only affect one node, no shared cables, lots of cables, central device failure breaks network
-* Star Mesh Hybrid - balance of efficiency and redundancy, star connects user devices, mesh makes backbone
+32 - bits displayed as 4 8-bit with dots in between
+	Called dotted decimal notation
