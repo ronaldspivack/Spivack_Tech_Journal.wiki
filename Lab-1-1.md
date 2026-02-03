@@ -1,4 +1,3 @@
-# Lab 1-1
 Used commands to view information about machines and websites.
 
 
