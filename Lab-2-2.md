@@ -1,4 +1,3 @@
-# Lab 2-2
 Used Wireshark to view MAC addresses while pinging. No problems with this lab.
 
 Command iprouteshow in linux to find dns
