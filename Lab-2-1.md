@@ -1,4 +1,3 @@
-# Lab 2-1
 Created a network in Cisco Packet Tracer. I didn't have any technical problems with this lab.
 
 ## Deploying workstations and switches
