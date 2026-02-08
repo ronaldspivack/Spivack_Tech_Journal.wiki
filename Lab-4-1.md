@@ -1,0 +1,1 @@
+Made a subnetting chart on google sheets and used it to answer questions in a canvas quiz.
