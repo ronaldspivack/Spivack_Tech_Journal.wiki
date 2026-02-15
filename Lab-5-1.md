@@ -5,7 +5,7 @@ To setup empty router, turn off, add number of ports needed, turn on, enter CLI,
 >
 > configure terminal
 >
-> for each port added:
+> > for each port added:
 >
 > interface "name"
 >
