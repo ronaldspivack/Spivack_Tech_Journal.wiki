@@ -1,0 +1,1 @@
+Created a subnet chart and implemented into a network on packet tracer. No problems or difficulty with this lab. 
