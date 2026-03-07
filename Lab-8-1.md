@@ -5,3 +5,6 @@ Creating Static Routes
 * enable
 * config terminal
 * ip route [destination ip] [destination subnet mask] [next hop ip]
+3. repeat for each route
+* exit
+4. repeat for each router
