@@ -2,6 +2,7 @@ Creating Static Routes
 
 1. enter router cli
 2. type commands:
+
 enable
 
 config terminal
