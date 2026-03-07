@@ -1,10 +1,10 @@
 Creating Static Routes
 
-1. enter router cli
-2. type commands:
-* enable
-* config terminal
-* ip route [destination ip] [destination subnet mask] [next hop ip]
-3. repeat for each route
-* exit
-4. repeat for each router
+* enter router cli
+* type commands:
+1. enable
+2. config terminal
+3. ip route [destination ip] [destination subnet mask] [next hop ip]
+* repeat #3 for each route
+4. exit
+* repeat for each router
