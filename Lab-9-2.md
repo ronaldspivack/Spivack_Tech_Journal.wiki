@@ -8,4 +8,10 @@ Enter CLI mode on the router and enter commands
 * Repeat for each network directly connected to the router
 * Repeat for each router in network
 
+
+
+Use the "show ip ospf neighbor" command in administrator mode to check OSPF neighbors
+Use "show ip route ospf" to see only OSPF routes in a table
+
+
 No issues or troubleshooting needed for this lab
