@@ -1,4 +1,3 @@
-Add an entry for configuring RIPv2 on Cisco
 Configuring RIP involves enabling it on the router and, declaring which of the directly connected networks should be advertised
 
 Enter CLI mode on the router and enter commands
@@ -10,4 +9,4 @@ Enter CLI mode on the router and enter commands
 * Repeat for each network directly connected to the router
 * Repeat for each router in network
 
-No issues or troubleshooting needed
+No issues or troubleshooting needed for this lab
