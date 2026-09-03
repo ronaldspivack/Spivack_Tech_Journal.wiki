@@ -3,6 +3,7 @@ This is my wiki for classes I'm taking at Champlain College. Here you will find 
 
 ## Class Journals
 * [[NET150 S26]]
+* [[SEC250 F26]]
 
 ***
 
